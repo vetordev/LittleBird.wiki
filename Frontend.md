@@ -1,2 +1,2 @@
-#Instalações prévias
+# Instalações prévias
 `yarn add styled-components`
