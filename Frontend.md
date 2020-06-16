@@ -1,4 +1,8 @@
 ## Instalações prévias
 - `yarn add styled-components`
 - `yarn add @react-navigation/native`
-- `expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view`
+- `expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context 
+@react-native-community/masked-view`
+- `yarn add @react-navigation/stack`
+- `yarn add react-native-snap-carousel`
+- `expo install @expo-google-fonts/nunito @expo-google-fonts/ubuntu expo-font`
