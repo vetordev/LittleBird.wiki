@@ -6,3 +6,4 @@
 - `yarn add @react-navigation/stack`
 - `yarn add react-native-snap-carousel`
 - `expo install @expo-google-fonts/nunito @expo-google-fonts/ubuntu expo-font`
+- `yarn add polished`
