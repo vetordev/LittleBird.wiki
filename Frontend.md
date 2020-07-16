@@ -8,3 +8,5 @@
 - `expo install @expo-google-fonts/nunito @expo-google-fonts/ubuntu expo-font`
 - `yarn add polished`
 - `yarn add react-native-render-html`
+- `yarn add react-native-htmlview`
+- `yarn add react-native-webview`
