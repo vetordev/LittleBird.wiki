@@ -10,3 +10,4 @@
 - `yarn add react-native-render-html`
 - `yarn add react-native-htmlview`
 - `yarn add react-native-webview`
+- `yarn add @react-native-community/async-storage`
