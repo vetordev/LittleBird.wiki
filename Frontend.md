@@ -11,3 +11,5 @@
 - `yarn add react-native-htmlview`
 - `yarn add react-native-webview`
 - `yarn add @react-native-community/async-storage`
+- `yarn add axios`
+-
