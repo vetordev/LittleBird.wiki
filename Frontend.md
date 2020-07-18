@@ -12,4 +12,6 @@
 - `yarn add react-native-webview`
 - `yarn add @react-native-community/async-storage`
 - `yarn add axios`
+- `yarn add @unform/core @unform/mobile`
+- `yarn add yup`
  
