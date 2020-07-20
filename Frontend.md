@@ -15,3 +15,4 @@
 - `yarn add @unform/core @unform/mobile`
 - `yarn add yup`
 - `yarn add expo-constants`
+- `yarn add react-native-svg`
