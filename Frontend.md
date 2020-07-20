@@ -14,4 +14,4 @@
 - `yarn add axios`
 - `yarn add @unform/core @unform/mobile`
 - `yarn add yup`
- 
+- `yarn add expo-constants`
