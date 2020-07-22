@@ -17,3 +17,4 @@
 - `yarn add expo-constants`
 - `yarn add react-native-svg`
 - `yarn add @react-navigation/bottom-tabs`
+- `expo install @expo/vector-icons`
