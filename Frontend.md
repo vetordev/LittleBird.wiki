@@ -16,3 +16,4 @@
 - `yarn add yup`
 - `yarn add expo-constants`
 - `yarn add react-native-svg`
+- `yarn add @react-navigation/bottom-tabs`
