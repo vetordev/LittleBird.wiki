@@ -18,3 +18,4 @@
 - `yarn add react-native-svg`
 - `yarn add @react-navigation/bottom-tabs`
 - `expo install @expo/vector-icons`
+- `yarn add @react-native-community/checkbox`
