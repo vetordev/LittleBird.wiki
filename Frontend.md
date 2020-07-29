@@ -20,3 +20,4 @@
 - `expo install @expo/vector-icons`
 - `yarn add @react-native-community/checkbox`
 - `yarn add react-native-elements`
+- `expo install react-native-webview`
